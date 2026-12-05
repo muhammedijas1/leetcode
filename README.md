@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/muhammedijas1/leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/muhammedijas1/leetcode/tree/master/0169-majority-element) |
 | [1051-height-checker](https://github.com/muhammedijas1/leetcode/tree/master/1051-height-checker) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/muhammedijas1/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1732-find-the-highest-altitude](https://github.com/muhammedijas1/leetcode/tree/master/1732-find-the-highest-altitude) |
 ## Two Pointers
 |  |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/muhammedijas1/leetcode/tree/master/0292-nim-game) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/muhammedijas1/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [2469-convert-the-temperature](https://github.com/muhammedijas1/leetcode/tree/master/2469-convert-the-temperature) |
 | [2651-calculate-delayed-arrival-time](https://github.com/muhammedijas1/leetcode/tree/master/2651-calculate-delayed-arrival-time) |
 ## String
