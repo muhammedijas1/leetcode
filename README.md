@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/muhammedijas1/leetcode/tree/master/0169-majority-element) |
+| [0771-jewels-and-stones](https://github.com/muhammedijas1/leetcode/tree/master/0771-jewels-and-stones) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0709-to-lower-case](https://github.com/muhammedijas1/leetcode/tree/master/0709-to-lower-case) |
+| [0771-jewels-and-stones](https://github.com/muhammedijas1/leetcode/tree/master/0771-jewels-and-stones) |
 | [1108-defanging-an-ip-address](https://github.com/muhammedijas1/leetcode/tree/master/1108-defanging-an-ip-address) |
 ## Prefix Sum
 |  |
